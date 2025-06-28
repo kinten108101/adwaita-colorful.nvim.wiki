@@ -1,0 +1,1 @@
+- Tested support for ocaml-lsp-server (OCaml, Reason, Dune)
